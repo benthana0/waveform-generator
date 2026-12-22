@@ -7,7 +7,7 @@ module square_gen_tb;
     logic square_out;
 
     square_gen #(
-    .HALF_PERIOD_CYCLES(1)
+    .HALF_PERIOD_CYCLES(3)
     ) dut (
         .clk(clk),
         .rst(rst),
