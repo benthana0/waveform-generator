@@ -1,0 +1,33 @@
+# Vivado project and build directory
+/vivado/
+
+# Vivado generated files
+.Xil/
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.dcp
+*.bit
+*.rpt
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
+
+# Simulation
+xsim.dir/
+*.vcd
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor and OS
+.vscode/
+.DS_Store
+Thumbs.db
