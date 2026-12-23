@@ -8,6 +8,7 @@ module dds_tb;
     logic clk = 0;
     logic rst;
     logic sample_en;
+    logic [7:0] sine_out;
 
     logic [PHASE_WIDTH-1:0] phase_step;
     logic [PHASE_WIDTH-1:0] phase;
@@ -33,7 +34,8 @@ module dds_tb;
         .phase_in(phase),    
         .saw_out(saw_out),
         .square_out(square_out),
-        .triangle_out(triangle_out)
+        .triangle_out(triangle_out),
+        .sine_out(sine_out)
     );
     
     always #5 clk = ~clk;
